@@ -1,0 +1,165 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+    color: white;
+}
+
+body {
+    background-color: #1a1a1a;
+}
+
+.home {
+    background-color: #000000;
+    padding-top: 30px;
+
+
+
+
+    .logo {
+        text-align: center;
+        padding: 20px 0;
+
+    }
+
+    .container {
+        max-width: 1260px;
+        margin: auto;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+        & .content {
+            gap: 40px;
+            width: 550px;
+            display: flex;
+            flex-direction: column;
+
+            & h1 {
+                font-size: 48px;
+                font-weight: 700;
+                line-height: 60px;
+
+                & span {
+                    color: #11b0c8;
+                }
+
+            }
+
+            & .descripton {
+                font-size: 20px;
+                display: flex;
+                flex-direction: column;
+                gap: 24px;
+
+
+                & a {
+                    width: 170px;
+                    background-color: #11b0c8;
+                    padding: 10px 20px;
+                    font-size: 14px;
+                    border-radius: 100px;
+                    text-decoration: none;
+
+                }
+
+
+            }
+
+            & p:last-child {
+                color: #11b0c8;
+
+            }
+        }
+
+    }
+}
+
+.personagens {
+    max-width: 1260px;
+    margin: auto;
+    padding-top: 120px;
+
+    & .h2 {
+        margin-bottom: 35px;
+    }
+
+    & .cardss {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 25px;
+        align-items: center;
+        
+
+        &            cardss {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+  &
+
+        .card {
+    background-color: #1a1a1a;
+    border: 1px solid #8686864f; /* borda aparece */
+    border-radius: 12px;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    transition: 0.2s ease-in-out;
+}
+
+ .card:hover {
+    border-color: #11b0c8; /* efeito hover opcional */
+}
+        
+
+            & hearder{
+                margin-bottom: 19px;
+                & img{
+                    width: 262px;
+                    height: 200px;
+                    object-fit: cover;
+                    border-radius: 16px;
+                margin-bottom: 16px;}
+            }
+
+ 
+
+
+
+
+             & .content {
+                display: flex;
+                flex-direction: column;
+                gap: 8px;
+
+                 & .status{
+                    display: flex;
+                    gap: 4px;
+
+                }
+            }
+        }
+    }
+
+
+.carregar-mais{
+    width: 231px;
+    margin :auto;
+    margin-top: 71px;
+    margin-bottom: 79px;
+
+    & button{
+        width: 231px;
+        background-color: #11b0c8;
+        padding: 15px;
+        border-radius: 100px;
+        border: none;
+        cursor: pointer;
+        font-size: 20px;
+        font-weight: bold;
+    }
+}
